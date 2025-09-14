@@ -57,12 +57,8 @@ v.Cluster 5 (Magenta): Low income, low spending
 
 ▶️ Getting Started:
 1. Clone the repo
-git clone https://github.com/your-username/kmeans-customer-segmentation.git
-cd kmeans-customer-segmentation
-
 2. Install dependencies
 pip install -r requirements.txt
-
 3. Run the notebook
 jupyter notebook "kmeans clustering.ipynb"
 
